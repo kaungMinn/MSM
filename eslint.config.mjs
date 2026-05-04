@@ -14,6 +14,9 @@ export default antfu({
     semi: true,
     quotes: "double",
   },
+  ignores: [
+    "drizzle/**",
+  ],
 }, {
   rules: {
     "ts/no-redeclare": "off",
